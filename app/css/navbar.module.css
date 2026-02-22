@@ -1,0 +1,471 @@
+.navContainer {
+    -webkit-backdrop-filter: none;
+    width: 100%;
+    font-family: var(--font-space-grotesk), "Space Grotesk", sans-serif;
+    background: #fff;
+    border-bottom: 1px solid #f1f1f133;
+    transform: translateZ(0);
+    box-shadow: 0 1px 3px #0000000d;
+
+}
+
+
+.navInner {
+    justify-content: space-between;
+    align-items: center;
+    width: 95%;
+    margin: 0 auto;
+    padding: 1rem;
+    display: flex
+}
+
+.navLeft {
+    align-items: center;
+    display: flex
+}
+
+.navLogoText {
+    color: #000;
+    letter-spacing: -.02em;
+    padding: .2rem .4rem;
+    font-size: 2rem;
+    font-weight: 800;
+    text-decoration: none
+}
+
+.navLinks {
+    justify-content: center;
+    align-items: center;
+    gap: 1.8rem;
+    list-style: none;
+    display: flex
+}
+
+.navLinkItem {
+    align-items: center;
+    display: flex
+}
+
+.navLinkText {
+    color: #000;
+    font-size: 1rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: color .2s
+}
+
+.navLinkText:hover {
+    color: #ff4c00
+}
+
+.navRight {
+    align-items: center;
+    gap: 16.62px;
+    display: flex
+}
+
+.navSecondaryButton,
+.navPrimaryButton {
+    width: 181.938px;
+    height: 54px;
+    font-family: var(--font-inter), "Inter", sans-serif;
+    letter-spacing: -.4px;
+    text-align: center;
+    opacity: 1;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    border-radius: .6rem;
+    justify-content: center;
+    align-items: center;
+    padding: .7rem 1.4rem;
+    font-size: 13.29px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 100%;
+    text-decoration: none;
+    transition: all .25s;
+    display: flex;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 .3rem #ff4c00
+}
+
+.navSecondaryButton {
+    color: #000;
+    background-color: #fff;
+    border: 1px solid #dcdcdc
+}
+
+.navSecondaryButton:hover {
+    background-color: #f9f9f9
+}
+
+.navPrimaryButton {
+    color: #fff;
+    background-color: #000;
+    border: none
+}
+
+.navPrimaryButton:hover {
+    background-color: #222
+}
+
+.navMenuIcon {
+    cursor: pointer;
+    z-index: 60;
+    background: 0 0;
+    border: none;
+    display: none
+}
+
+.iconHamburger,
+.iconClose {
+    background-color: #000;
+    width: 1.5rem;
+    height: .15rem;
+    transition: all .3s;
+    position: relative
+}
+
+.iconHamburger:before,
+.iconHamburger:after {
+    content: "";
+    background-color: #000;
+    width: 1.5rem;
+    height: .15rem;
+    transition: all .3s;
+    position: absolute;
+    left: 0
+}
+
+.iconHamburger:before {
+    top: -.4rem
+}
+
+.iconHamburger:after {
+    top: .4rem
+}
+
+.iconClose {
+    transform: rotate(45deg)
+}
+
+.iconClose:before {
+    content: "";
+    background-color: #000;
+    width: 1.5rem;
+    height: .15rem;
+    position: absolute;
+    left: 0;
+    transform: rotate(-90deg)
+}
+
+.navMobileMenu {
+    -webkit-backdrop-filter: blur(120px);
+    z-index: 55;
+    background-color: #fffffffa;
+    border-top: 1px solid #eeeeee4d;
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    max-height: calc(100vh - 80px);
+    padding: 2rem 1.5rem;
+    animation: .3s forwards fadeSlideDown;
+    display: flex;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    overflow-y: auto;
+    transform: translateZ(0);
+    box-shadow: 0 4px 20px #0000001a
+}
+
+@keyframes fadeSlideDown {
+    0% {
+        opacity: 0;
+        transform: translateY(-.5rem)
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0)
+    }
+}
+
+.navMobileLinks {
+    flex-direction: column;
+    align-items: stretch;
+    gap: .5rem;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex
+}
+
+.navMobileLinks li {
+    width: 100%
+}
+
+.navMobileLink {
+    color: #000;
+    text-align: left;
+    border-radius: .5rem;
+    width: 100%;
+    padding: .9rem 1rem;
+    font-size: 1.05rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: all .2s;
+    display: block
+}
+
+.navMobileLink:hover {
+    color: #ff4c00;
+    background-color: #ff4c000d
+}
+
+.navMobileButtons {
+    border-top: 1px solid #0000001a;
+    flex-direction: column;
+    gap: 1rem;
+    width: 100%;
+    margin-top: 1.5rem;
+    padding-top: 1.5rem;
+    display: flex
+}
+
+.navMobileSecondary,
+.navMobilePrimary {
+    text-align: center;
+    width: 100%;
+    font-size: 1rem;
+    font-weight: 600;
+    font-family: var(--font-inter), "Inter", sans-serif;
+    letter-spacing: -.3px;
+    border-radius: .6rem;
+    padding: 1rem 1.5rem;
+    text-decoration: none;
+    transition: all .2s;
+    display: block
+}
+
+.navMobileSecondary {
+    color: #000;
+    background-color: #fff;
+    border: 1.5px solid #000
+}
+
+.navMobileSecondary:hover {
+    background-color: #f9f9f9;
+    transform: translateY(-1px)
+}
+
+.navMobilePrimary {
+    color: #fff;
+    background-color: #000;
+    border: none;
+    box-shadow: 0 .3rem #ff4c00
+}
+
+.navMobilePrimary:hover {
+    background-color: #222;
+    transform: translateY(-1px);
+    box-shadow: 0 .4rem #ff4c00
+}
+
+.saleBanner {
+    background-color: #f5f5f0;
+    border-top: 1px solid #f1f1f133;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: .75rem 1rem;
+    display: flex
+}
+
+.saleBannerContent {
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: .75rem;
+    width: 100%;
+    max-width: 1400px;
+    display: flex
+}
+
+.saleText {
+    color: #000;
+    letter-spacing: .02em;
+    text-transform: uppercase;
+    font-size: 1.1rem;
+    font-weight: 800
+}
+
+.asterisk {
+    color: #ff4c00;
+    font-size: 1.2rem;
+    font-weight: 700;
+    line-height: 1
+}
+
+.discountText {
+    color: #000;
+    font-size: .95rem;
+    font-weight: 500
+}
+
+.countdownContainer {
+    align-items: center;
+    gap: .5rem;
+    display: flex
+}
+
+.countdownBox {
+    text-align: center;
+    background-color: #fff;
+    border: 2px solid #ff4c00;
+    border-radius: .5rem;
+    min-width: 60px;
+    padding: .5rem .75rem;
+    box-shadow: 0 2px 4px #ff4c0033
+}
+
+.countdownNumber {
+    color: #000;
+    margin-bottom: .2rem;
+    font-size: 1.25rem;
+    font-weight: 800;
+    line-height: 1.2
+}
+
+.countdownLabel {
+    color: #000;
+    text-transform: uppercase;
+    letter-spacing: .02em;
+    font-size: .7rem;
+    font-weight: 500
+}
+
+@media (max-width: 900px) {
+    .navInner {
+        padding: 1rem 1.5rem
+    }
+
+    .navLogoText {
+        font-size: 1.4rem
+    }
+
+    .navLinks,
+    .navRight {
+        display: none
+    }
+
+    .navMenuIcon {
+        display: block
+    }
+
+    .navMobileLinks {
+        text-align: left
+    }
+
+    .navMobileMenu {
+        padding: 1.5rem 1.25rem
+    }
+
+    .navMobileLink {
+        padding: .85rem .9rem;
+        font-size: 1rem
+    }
+
+    .navMobileButtons {
+        gap: .9rem;
+        margin-top: 1.25rem;
+        padding-top: 1.25rem
+    }
+
+    .navMobileSecondary,
+    .navMobilePrimary {
+        padding: .95rem 1.25rem;
+        font-size: .95rem
+    }
+
+    .saleBanner {
+        padding: .6rem .75rem
+    }
+
+    .saleBannerContent {
+        gap: .5rem;
+        font-size: .9rem
+    }
+
+    .saleText {
+        font-size: .95rem
+    }
+
+    .discountText {
+        font-size: .85rem
+    }
+
+    .asterisk {
+        font-size: 1rem
+    }
+
+    .countdownBox {
+        min-width: 50px;
+        padding: .4rem .6rem
+    }
+
+    .countdownNumber {
+        font-size: 1.1rem
+    }
+
+    .countdownLabel {
+        font-size: .65rem
+    }
+}
+
+@media (max-width: 600px) {
+    .navMobileMenu {
+        padding: 1.25rem 1rem
+    }
+
+    .navMobileLink {
+        padding: .8rem .85rem;
+        font-size: .95rem
+    }
+
+    .navMobileButtons {
+        gap: .85rem;
+        margin-top: 1rem;
+        padding-top: 1rem
+    }
+
+    .navMobileSecondary,
+    .navMobilePrimary {
+        padding: .9rem 1.15rem;
+        font-size: .9rem
+    }
+
+    .saleBannerContent {
+        flex-direction: column;
+        gap: .75rem
+    }
+
+    .countdownContainer {
+        gap: .4rem
+    }
+
+    .countdownBox {
+        min-width: 45px;
+        padding: .35rem .5rem
+    }
+
+    .countdownNumber {
+        font-size: 1rem
+    }
+
+    .countdownLabel {
+        font-size: .6rem
+    }
+}

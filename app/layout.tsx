@@ -1,14 +1,26 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist, Geist_Mono, Fjalla_One, Fira_Sans } from "next/font/google";
 import "./globals.css";
+import Navbar from "./components/Navbar";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
 });
 
+const firaSans = Fira_Sans({
+  weight: '400',
+  variable: "--font-fira-sans",
+  subsets: ["latin"],
+});
+
 const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
+  subsets: ["latin"],
+});
+const fjallaOne = Fjalla_One({
+  weight: "400",
+  variable: "--font-fjalla-one",
   subsets: ["latin"],
 });
 
@@ -25,8 +37,9 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${geistSans.variable} ${firaSans.variable} ${geistMono.variable} ${fjallaOne.variable} antialiased`}
       >
+        <Navbar />
         {children}
       </body>
     </html>
